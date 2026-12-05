@@ -1,0 +1,11 @@
+{
+  "name": "tax-assistant-mcp",
+  "version": "1.0.0",
+  "description": "中国小规模纳税人税务合规助手 MCP Server：小规模税额计算、征期提示、申报材料清单。所有数据回核官方原文并附出处。",
+  "type": "module",
+  "main": "index.js",
+  "bin": { "tax-assistant-mcp": "index.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
