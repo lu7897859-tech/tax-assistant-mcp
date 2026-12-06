@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lu7897859-tech/tax-assistant-mcp",
+  "description": "China small-scale taxpayer tax compliance assistant: VAT + surcharge calculator (300k CNY quarterly exemption, 1% rate), filing deadline reminder, filing checklist. Every figure cites the official announcement; policy batch valid until 2027-12-31.",
+  "title": "China Tax Assistant (Small-Scale Taxpayer)",
+  "repository": {
+    "url": "https://github.com/lu7897859-tech/tax-assistant-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "tax-assistant-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "keywords": [
+        "china",
+        "tax",
+        "vat",
+        "small-scale-taxpayer",
+        "xiaoguimo-nashuiren",
+        "accounting",
+        "发票",
+        "报税",
+        "小规模纳税人",
+        "增值税",
+        "代理记账"
+      ],
+      "policySources": [
+        "财政部 税务总局公告2023年第19号",
+        "财政部 税务总局公告2023年第12号",
+        "国家税务总局公告2022年第6号",
+        "中华人民共和国税收征收管理法 第三十二条"
+      ],
+      "verifiedDate": "2026-12-05",
+      "policyValidUntil": "2027-12-31"
+    }
+  }
+}

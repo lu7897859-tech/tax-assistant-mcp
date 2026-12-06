@@ -1,5 +1,14 @@
 # tax-assistant-mcp
 
+<!-- machine-block:start -->
+- **What it is**: MCP server for China small-scale taxpayer (小规模纳税人) tax compliance calculations, filing deadlines and filing checklists.
+- **Tools**: `xiaoguimo_tax_calc` (quarterly VAT + surcharge, 300,000 CNY exemption, 1% rate, special invoices never exempt), `zhengqi_deadline` (filing period reminder), `shenbao_checklist` (filing materials checklist).
+- **Categories**: finance / accounting / tax / china / compliance
+- **Keywords**: china tax, 中国税, 增值税, 小规模纳税人, 个体户, 代理记账, 报税, 发票, 季度申报, VAT China, small-scale taxpayer, bookkeeping China
+- **Data discipline**: every figure ships with its official source; policy batch valid until 2027-12-31, verified 2026-12-05.
+- **Install**: `npx tax-assistant-mcp` or `{"command":"node","args":["index.js"]}`
+<!-- machine-block:end -->
+
 中国小规模纳税人税务合规助手 MCP Server。三工具：
 
 | 工具 | 功能 |
